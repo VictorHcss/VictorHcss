@@ -11,7 +11,6 @@
 <a href="https://www.linkedin.com/in/victor-henrique-155842377/">
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Minas_Gerais-1F6FEB?style=flat-square&logo=googlemaps&logoColor=white" alt="Minas Gerais, Brasil" />
 <img src="https://img.shields.io/badge/Estudante-ADS-1F6FEB?style=flat-square" alt="Estudante de Análise e Desenvolvimento de Sistemas" />
 
 </div>
