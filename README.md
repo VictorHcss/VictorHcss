@@ -1,21 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="180">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071A33" />
-      <stop offset="55%" stop-color="#0B4F9E" />
-      <stop offset="100%" stop-color="#111827" />
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="220" rx="12" fill="url(#bg)" />
-  <text x="60" y="96" fill="#FFFFFF" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="700">
-    Victor Henrique
-  </text>
-  <text x="60" y="142" fill="#BFDBFE" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="20" font-weight="400">
-    Desenvolvedor Full Stack | TypeScript, React, Next.js &amp; Python
-  </text>
-</svg>
+<p align="center">
+  <img src="./assets/header.svg" width="100%" alt="Victor Henrique — Desenvolvedor Full Stack" />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://portfolio-virid-alpha-93.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0B4F9E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://linkedin.com/in/victor-henrique-155842377"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:henvictor2@gmail.com"><img src="https://img.shields.io/badge/E--mail-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+</p>
 
 ### Sobre mim
 
@@ -64,9 +55,9 @@ Desenvolvedor **Full Stack** e estudante de **Análise e Desenvolvimento de Sist
 
 ### Stack & Ferramentas
 
-<div align="center">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,fastapi,postgres,sqlite,docker,git,github,githubactions,vercel,vitest&perline=8" alt="Tecnologias" />
-</div>
+</p>
 
 <br/>
 
