@@ -60,5 +60,3 @@ Desenvolvedor **Full Stack** e estudante de **Análise e Desenvolvimento de Sist
 </p>
 
 <br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:0B4F9E,100:071A33&height=90&section=footer" alt="" />
