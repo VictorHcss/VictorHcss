@@ -1,64 +1,180 @@
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Victor Henrique — Desenvolvedor Full Stack">
   <defs>
+    <!-- Fundo preto e vermelho -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#071A33"/>
-      <stop offset="55%" stop-color="#0B4F9E"/>
-      <stop offset="100%" stop-color="#111827"/>
+      <stop offset="0%" stop-color="#080808"/>
+      <stop offset="55%" stop-color="#300909"/>
+      <stop offset="100%" stop-color="#111111"/>
     </linearGradient>
+
+    <!-- Brilho vermelho -->
     <radialGradient id="glow" cx="85%" cy="20%" r="55%">
-      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#EF2929" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EF2929" stop-opacity="0"/>
     </radialGradient>
+
+    <!-- Grade de fundo -->
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
     </pattern>
-    <clipPath id="card"><rect width="1200" height="260" rx="16"/></clipPath>
+
+    <clipPath id="card">
+      <rect width="1200" height="260" rx="16"/>
+    </clipPath>
+
     <style>
-      .t { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; }
-      .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
-      .fade1 { opacity: 0; animation: up .8s ease-out .1s forwards; }
-      .fade2 { opacity: 0; animation: up .8s ease-out .35s forwards; }
-      .fade3 { opacity: 0; animation: up .8s ease-out .6s forwards; }
-      .cursor { animation: blink 1s steps(1) infinite; }
-      .float { animation: float 6s ease-in-out infinite; }
-      @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes blink { 50% { opacity: 0; } }
-      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      .t {
+        font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      .mono {
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+
+      .fade1 {
+        opacity: 0;
+        animation: up .8s ease-out .1s forwards;
+      }
+
+      .fade2 {
+        opacity: 0;
+        animation: up .8s ease-out .35s forwards;
+      }
+
+      .fade3 {
+        opacity: 0;
+        animation: up .8s ease-out .6s forwards;
+      }
+
+      .cursor {
+        animation: blink 1s steps(1) infinite;
+      }
+
+      .float {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      @keyframes up {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes blink {
+        50% {
+          opacity: 0;
+        }
+      }
+
+      @keyframes float {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-6px);
+        }
+      }
     </style>
   </defs>
 
+  <!-- Plano de fundo -->
   <g clip-path="url(#card)">
     <rect width="1200" height="260" fill="url(#bg)"/>
     <rect width="1200" height="260" fill="url(#grid)"/>
     <rect width="1200" height="260" fill="url(#glow)"/>
-    <circle cx="1080" cy="230" r="140" fill="none" stroke="#93C5FD" stroke-opacity="0.12" stroke-width="2"/>
-    <circle cx="1080" cy="230" r="90" fill="none" stroke="#93C5FD" stroke-opacity="0.10" stroke-width="2"/>
+
+    <!-- Círculos decorativos -->
+    <circle
+      cx="1080"
+      cy="230"
+      r="140"
+      fill="none"
+      stroke="#EF4444"
+      stroke-opacity="0.16"
+      stroke-width="2"
+    />
+
+    <circle
+      cx="1080"
+      cy="230"
+      r="90"
+      fill="none"
+      stroke="#EF4444"
+      stroke-opacity="0.12"
+      stroke-width="2"
+    />
   </g>
 
-  <!-- barra de acento -->
-  <rect x="60" y="62" width="4" height="118" rx="2" fill="#60A5FA"/>
+  <!-- Barra lateral vermelha -->
+  <rect
+    x="60"
+    y="62"
+    width="4"
+    height="118"
+    rx="2"
+    fill="#EF2929"
+  />
 
-  <text class="t mono fade1" x="84" y="82" fill="#93C5FD" font-size="16" letter-spacing="1">
-    &gt; olá, eu sou<tspan class="cursor" fill="#60A5FA"> _</tspan>
+  <!-- Saudação -->
+  <text
+    class="t mono fade1"
+    x="84"
+    y="82"
+    fill="#F87171"
+    font-size="16"
+    letter-spacing="1"
+  >
+    &gt; olá, eu sou<tspan class="cursor" fill="#EF2929"> _</tspan>
   </text>
 
-  <text class="t fade2" x="82" y="140" fill="#FFFFFF" font-size="52" font-weight="700" letter-spacing="-0.5">
+  <!-- Nome -->
+  <text
+    class="t fade2"
+    x="82"
+    y="140"
+    fill="#FFFFFF"
+    font-size="52"
+    font-weight="700"
+    letter-spacing="-0.5"
+  >
     Victor Henrique
   </text>
 
-  <text class="t fade3" x="84" y="178" fill="#BFDBFE" font-size="21">
+  <!-- Descrição -->
+  <text
+    class="t fade3"
+    x="84"
+    y="178"
+    fill="#D1D1D1"
+    font-size="21"
+  >
     Desenvolvedor Full Stack · TypeScript, React, Next.js &amp; Python
   </text>
 
-  <!-- chips -->
+  <!-- Tecnologias -->
   <g class="fade3 t" font-size="13" font-weight="600">
-    <g fill="#FFFFFF" fill-opacity="0.08" stroke="#93C5FD" stroke-opacity="0.35">
+
+    <!-- Fundo e bordas dos chips -->
+    <g
+      fill="#FFFFFF"
+      fill-opacity="0.06"
+      stroke="#EF4444"
+      stroke-opacity="0.40"
+    >
       <rect x="84" y="200" width="92" height="28" rx="14"/>
       <rect x="186" y="200" width="104" height="28" rx="14"/>
       <rect x="300" y="200" width="88" height="28" rx="14"/>
       <rect x="398" y="200" width="78" height="28" rx="14"/>
     </g>
-    <g fill="#E5E7EB" text-anchor="middle">
+
+    <!-- Texto das tecnologias -->
+    <g fill="#E5E5E5" text-anchor="middle">
       <text x="130" y="219">Node.js</text>
       <text x="238" y="219">PostgreSQL</text>
       <text x="344" y="219">FastAPI</text>
@@ -66,8 +182,18 @@
     </g>
   </g>
 
-  <!-- símbolo de código -->
+  <!-- Símbolo de programação -->
   <g class="float" transform="translate(0,0)">
-    <text class="mono" x="960" y="150" fill="#FFFFFF" fill-opacity="0.85" font-size="84" font-weight="700">&lt;/&gt;</text>
+    <text
+      class="mono"
+      x="960"
+      y="150"
+      fill="#EF4444"
+      fill-opacity="0.9"
+      font-size="84"
+      font-weight="700"
+    >
+      &lt;/&gt;
+    </text>
   </g>
 </svg>
