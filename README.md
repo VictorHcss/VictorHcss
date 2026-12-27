@@ -3,15 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio-virid-alpha-93.vercel.app">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-B91C1C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" />
-  </a>
-  <a href="https://linkedin.com/in/victor-henrique-155842377">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:henvictor2@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-1F1F1F?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
-  </a>
+  <a href="https://portfolio-virid-alpha-93.vercel.app"><img src="./assets/btn-portfolio.svg" height="40" alt="Portfólio" /></a>&nbsp;
+  <a href="https://linkedin.com/in/victor-henrique-155842377"><img src="./assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:henvictor2@gmail.com"><img src="./assets/btn-email.svg" height="40" alt="E-mail" /></a>
 </p>
 
 ### Sobre mim
@@ -30,6 +24,8 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minh
   <img src="./assets/stack.svg" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, FastAPI, Java, PostgreSQL, SQLite, Docker, Git, GitHub, GitHub Actions, Vercel e Vitest" />
 </p>
 
+<br/>
+
 <p align="center">
-  <sub>VH</sub>
+  <img src="./assets/footer.svg" width="100%" alt="VH" />
 </p>
