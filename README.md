@@ -27,7 +27,9 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e estou construindo minh
 ### Tecnologias
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, FastAPI, Java, PostgreSQL, SQLite, Docker, Git, GitHub, GitHub Actions, Vercel e Vitest" />
+  <img src="./assets/stack.svg" alt="TypeScript, JavaScript, React, Next.js, Node.js, Tailwind, Python, FastAPI, Java, PostgreSQL, SQLite, Docker, Git, GitHub, GitHub Actions, Vercel e Vitest" />
 </p>
 
-<sub>VH</sub>
+<p align="center">
+  <sub>VH</sub>
+</p>
